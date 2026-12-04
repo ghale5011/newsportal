@@ -33,4 +33,8 @@ class PageController extends BaseController
 
         return view('frontend.article', compact('article',"advertises"));
     }
+    public function search()
+    {
+        return view('frontend.search');
+    }
 }

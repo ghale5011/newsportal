@@ -50,7 +50,7 @@ $remaining_categories = $categories->skip(6);
                 @endif
 
             </div>
-            <form action="" method="get" class=" relative text-base">
+            <form action=" {{ route('search') }}" method="get" class=" relative text-base">
                 <input type="text" name="q" id="q" class="bg-white text-(--text) py-2 px-4 rounded-full"
                     placeholder="Search Article">
 
